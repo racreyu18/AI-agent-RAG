@@ -1,0 +1,25 @@
+
+# Environment and secrets
+.env
+.env.*
+
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyc
+
+# VS Code
+.vscode/
+
+# Local vector database and uploaded document data
+vector_db/
+
+# Downloaded installation packages
+*.whl
+
+# Test and temporary files
+.pytest_cache/
